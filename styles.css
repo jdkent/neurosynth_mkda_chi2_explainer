@@ -218,6 +218,19 @@ figcaption {
   color: var(--muted);
 }
 
+.inline-formula,
+code {
+  font-family: "Spline Sans", sans-serif;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+code {
+  background: rgba(20, 33, 38, 0.06);
+  padding: 0.08rem 0.35rem;
+  border-radius: 0.35rem;
+}
+
 .plain-list {
   margin: 1rem 0;
   padding-left: 1rem;

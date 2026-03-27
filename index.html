@@ -300,13 +300,96 @@
         </div>
       </section>
 
-      <section class="scene" id="scene-brain" data-scene="7">
-        <div class="scene-inner">
+      <section class="scene scene-stat" id="scene-zscore" data-scene="7">
+        <div class="scene-inner wide">
           <div class="scene-copy">
             <p class="step-label">Step 7</p>
+            <h2>How Neurosynth turns the two-way chi-square into association-test_z.</h2>
+            <p>
+              In the Neurosynth code, the 2x2 table is used to run a two-way chi-square test at every voxel. That returns a p-value for specificity: does activation depend on whether the feature is present?
+            </p>
+            <p>
+              The p-value is converted into a z-score and assigns a sign from the direction of the effect, using whether <span class="inline-formula">P(A | F)</span> is larger or smaller than <span class="inline-formula">P(A | U)</span>.
+            </p>
+          </div>
+          <div class="scene-visual full-width">
+            <div class="stat-layout reveal from-bottom" data-animate-group="zscore">
+              <article class="equation-card" data-sequence="1">
+                <span class="math-label">Conditional rates</span>
+                <strong>P(A | F) = 45 / 60 = 0.75, P(A | U) = 20 / 60 = 0.33</strong>
+                <p>The code first computes activation rates for selected studies and unselected studies. Here activation is more common when the paper mentions memory.</p>
+              </article>
+              <article class="equation-card" data-sequence="2">
+                <span class="math-label">Two-way chi-square to z</span>
+                <strong>p &rarr; z = |&Phi;<sup>-1</sup>(p / 2)| &times; sign(P(A | F) - P(A | U))</strong>
+                <p>Neurosynth halves the p-value for a two-tailed conversion, maps it onto the normal distribution, and then restores the direction with the sign term.</p>
+              </article>
+              <article class="equation-card result-card" data-sequence="3">
+                <span class="math-label">What association-test_z means</span>
+                <strong>Positive because 0.75 &gt; 0.33</strong>
+                <p>This signed z image is stored as association-test_z. Positive voxels are more strongly associated with memory papers than with the comparison set.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene scene-math" id="scene-reverse" data-scene="8">
+        <div class="scene-inner wide">
+          <div class="scene-copy">
+            <p class="step-label">Step 8</p>
+            <h2>How Bayes' theorem gives the reverse-inference probability.</h2>
+            <p>
+              Separately from the z-score image, Neurosynth also computes the posterior probability of the feature given activation. This is the explicit Bayes step.
+            </p>
+            <p>
+              The reverse question is: if this voxel is active, how likely is the study to belong to the memory set? In the code, that is <span class="inline-formula">P(F | A)</span>.
+            </p>
+          </div>
+          <div class="scene-visual full-width">
+            <div class="math-panels reveal from-bottom" data-animate-group="reverse">
+              <article class="math-card formula-card" data-sequence="1">
+                <span class="math-label">formula</span>
+                <strong>P(F | A) = P(A | F) P(F) / P(A)</strong>
+                <p>In Neurosynth's code this is named <code>pFgA</code>. It is a posterior probability, not the z-score transform.</p>
+              </article>
+              <article class="math-card metric-chip" data-sequence="2">
+                <span class="math-label">Feature prior</span>
+                <strong>60 / 120 = 0.50</strong>
+                <p>This is <span class="inline-formula">P(F)</span>, the baseline probability that a paper mentions memory before any activation evidence is considered.</p>
+              </article>
+              <article class="math-card metric-chip" data-sequence="3">
+                <span class="math-label">Activation given feature</span>
+                <strong>45 / 60 = 0.75</strong>
+                <p>This is <span class="inline-formula">P(A | F)</span>, the activation rate in the memory papers.</p>
+              </article>
+              <article class="math-card metric-chip" data-sequence="4">
+                <span class="math-label">Overall activation rate</span>
+                <strong>65 / 120 = 0.54</strong>
+                <p>This is <span class="inline-formula">P(A)</span>, the voxel rate across the full study set.</p>
+              </article>
+              <article class="math-card formula-card" data-sequence="5">
+                <span class="math-label">Posterior probability</span>
+                <strong>(0.75 × 0.50) / 0.54 = 0.69</strong>
+                <p>So once this voxel is observed, the probability that the study belongs to the memory set rises from 0.50 to about 0.69.</p>
+              </article>
+              <article class="math-card metric-chip" data-sequence="6">
+                <span class="math-label">Uniform prior option</span>
+                <strong>Neurosynth default prior = 0.50</strong>
+                <p>The code also recomputes this posterior using a user-set prior, defaulting to 0.5, so reverse inference can be compared on a common baseline across features.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene" id="scene-brain" data-scene="9">
+        <div class="scene-inner">
+          <div class="scene-copy">
+            <p class="step-label">Step 9</p>
             <h2>Repeat that logic for every voxel in the brain.</h2>
             <p>
-              The single-voxel table was just the unit test. Neurosynth repeats the same association test across the full brain mask, producing one statistical value per voxel.
+              The single-voxel table was just the unit test. Neurosynth repeats the same calculations across the full brain mask, producing both signed z-score images and posterior probability images voxel by voxel.
             </p>
             <p>
               After that, the map is thresholded so only the more reliable associations remain visible.
@@ -323,28 +406,28 @@
         </div>
       </section>
 
-      <section class="scene scene-summary" id="scene-summary" data-scene="8">
+      <section class="scene scene-summary" id="scene-summary" data-scene="10">
         <div class="scene-inner">
           <div class="scene-copy reveal from-bottom">
             <p class="step-label">Summary</p>
             <h2>The story in one sentence</h2>
             <p>
-              Neurosynth asks whether a voxel appears disproportionately often in papers that use a term, and the answer comes from a 2x2 table repeated across the brain.
+              For each voxel, Neurosynth first tests the 2x2 table with a two-way chi-square, then converts that evidence into a signed association-test_z map, and separately applies Bayes' theorem to estimate how much activation at that voxel updates belief in the term.
             </p>
           </div>
           <div class="scene-visual">
             <div class="summary-stack reveal from-right">
               <div class="summary-card">
-                <span>Observed</span>
-                <strong>45 vs 20</strong>
+                <span>Chi-square test</span>
+                <strong>Observed table vs independence</strong>
               </div>
               <div class="summary-card">
-                <span>Expected under independence</span>
-                <strong>32.5 vs 32.5</strong>
+                <span>association-test_z map</span>
+                <strong>p-value converted to a signed z-score</strong>
               </div>
               <div class="summary-card accent">
-                <span>Interpretation</span>
-                <strong>This voxel is more associated with memory-tagged papers.</strong>
+                <span>Bayes update</span>
+                <strong>Activation raises the posterior probability of the term.</strong>
               </div>
             </div>
           </div>
