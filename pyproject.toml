@@ -1,0 +1,13 @@
+[project]
+name = "neurosynth-mkdachi2-explainer"
+version = "0.1.0"
+description = "Static scrollytelling site explaining a simplified Neurosynth chi-squared association test"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.8,<4",
+    "nilearn>=0.12,<1",
+    "numpy>=1.26,<3",
+]
+
+[tool.uv]
+package = false

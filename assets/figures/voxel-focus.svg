@@ -1,0 +1,2424 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="619.2pt" height="437.355937pt" viewBox="0 0 619.2 437.355937" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-03-26T20:51:18.595927</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 437.355937 
+L 619.2 437.355937 
+L 619.2 -0 
+L -0 -0 
+L -0 437.355937 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="path396">
+    <path d="M 276.899729 270.317635 
+C 279.792686 267.438759 280.313778 265.645568 280.347371 258.453645 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 280.347371 258.453645 
+C 280.206999 249.43642 285.820526 248.706156 288.324855 240.637729 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 288.324855 240.637729 
+C 289.915309 235.218462 299.393901 227.763309 313.716132 220.666859 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 313.716132 220.666859 
+C 325.461057 215.563024 338.282408 212.930122 346.943308 220.745964 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 346.943308 220.745964 
+C 350.971674 224.404699 351.741772 225.475226 352.665628 228.700674 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 352.665628 228.700674 
+C 353.969505 233.252824 358.167326 243.117009 360.173383 243.741776 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 360.173383 243.741776 
+C 367.266319 247.728895 370.725712 243.360189 375.627887 238.149289 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 375.627887 238.149289 
+C 382.05377 230.597784 381.199846 221.399203 375.804439 213.837815 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 375.804439 213.837815 
+C 369.388166 205.1515 367.31377 203.283214 360.186221 199.771467 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 360.186221 199.771467 
+C 345.003509 194.51999 329.752675 198.246833 312.664886 193.050428 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 312.664886 193.050428 
+C 306.098935 191.024031 294.682255 189.789429 287.713177 190.352153 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 287.713177 190.352153 
+C 264.917423 192.570551 238.228085 203.223578 217.719789 217.527672 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 217.719789 217.527672 
+C 210.764207 222.379031 203.521374 236.343818 201.132456 243.741776 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 201.132456 243.741776 
+C 203.945609 248.035444 202.84284 252.068961 203.942363 256.604485 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 203.942363 256.604485 
+C 204.475291 259.08108 213.368514 258.826784 216.672943 260.513522 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 216.672943 260.513522 
+C 219.999357 262.211459 235.190322 265.126507 238.296627 264.662955 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 238.296627 264.662955 
+C 239.823791 264.435058 243.444757 262.86838 246.343219 261.181432 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 246.343219 261.181432 
+C 255.589125 255.800224 259.820664 256.89679 268.061898 266.809655 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 268.061898 266.809655 
+C 273.478093 273.324465 273.764164 273.438023 276.899729 270.317702 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 276.899729 270.317702 
+L 276.899729 270.317635 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 247.361842 250.052949 
+C 239.29577 247.075833 229.827808 242.472729 231.760475 237.869735 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 231.760475 237.869735 
+C 233.195317 234.452361 240.992228 224.93099 246.372015 221.371906 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 246.372015 221.371906 
+C 256.969788 214.360794 275.96166 207.353524 284.305804 206.2722 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 284.305804 206.2722 
+C 287.820403 205.816743 293.297511 210.750177 293.297511 212.144308 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 293.297511 212.144308 
+C 293.297511 213.190063 287.63387 217.127387 280.371927 223.049651 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 280.371927 223.049651 
+C 274.86255 227.542652 275.071253 236.09807 269.975261 243.741843 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 269.975261 243.741843 
+C 265.300672 250.753509 260.450702 249.929643 257.606781 251.19843 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 257.606781 251.19843 
+C 254.646681 252.519016 253.781124 252.422244 247.361842 250.052949 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path396">
+    <path d="M 247.361842 250.052949 
+L 247.361842 250.052949 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 370.691774 420.192707 
+C 372.506821 419.697982 374.13687 421.286966 375.770408 420.681795 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 375.770408 420.681795 
+C 377.403955 420.076624 380.158168 420.461096 382.978798 420.192707 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 382.978798 420.192707 
+C 385.799436 419.924335 390.960446 421.053508 391.170144 420.84483 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 391.170144 420.84483 
+C 391.60017 420.416896 394.707074 396.674135 393.330322 392.781465 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 393.330322 392.781465 
+C 392.835792 391.383215 392.370707 385.541508 390.239418 383.274237 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 390.239418 383.274237 
+C 387.472333 380.330617 387.487085 379.198021 387.148522 377.40213 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 387.148522 377.40213 
+C 386.887757 376.018879 384.919844 374.807254 384.057618 372.089273 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 384.057618 372.089273 
+C 383.195391 369.371301 382.933227 365.746952 382.371672 362.022803 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 382.371672 362.022803 
+C 381.810117 358.298662 379.39193 353.569232 378.718791 352.235954 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 378.718791 352.235954 
+C 378.045635 350.902675 377.488413 347.511826 377.032845 345.524973 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 377.032845 345.524973 
+C 376.57726 343.538129 374.668255 340.602847 373.660952 338.25475 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 373.660952 338.25475 
+C 372.653659 335.906662 370.834733 332.528497 370.570048 331.26414 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 370.570048 331.26414 
+C 370.305372 329.999783 370.01302 327.066758 369.16509 325.392033 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 369.16509 325.392033 
+C 368.317144 323.717316 368.365994 318.609262 367.760141 315.045941 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 367.760141 315.045941 
+C 366.412083 307.117304 370.386474 307.693039 367.760141 302.462853 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 367.760141 302.462853 
+C 366.588754 300.130091 367.198156 298.122065 367.198156 296.590745 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 367.198156 296.590745 
+C 367.198156 293.71702 367.511489 292.011357 364.669237 288.481641 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 364.669237 288.481641 
+C 362.502517 285.790849 366.516376 285.66959 368.884102 285.685402 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 368.884102 285.685402 
+C 370.825983 285.698321 365.785223 278.522781 366.917168 280.652167 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 366.917168 280.652167 
+C 367.846689 282.400721 369.38208 277.296677 370.570048 277.296677 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 370.570048 277.296677 
+C 371.439853 277.296677 366.858151 272.162693 366.355183 270.585697 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 366.355183 270.585697 
+C 365.8961 269.146275 361.060368 265.268218 356.520494 261.358099 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 356.520494 261.358099 
+C 354.481637 259.60207 344.986548 261.449469 341.908963 260.519226 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 341.908963 260.519226 
+C 337.068561 259.056149 334.322205 264.234115 334.322205 266.111713 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 334.322205 266.111713 
+C 334.322205 266.742268 329.419667 266.011769 328.421393 266.950585 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 328.421393 266.950585 
+C 326.780074 268.494136 326.457173 270.593851 319.429677 271.144948 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 319.429677 271.144948 
+C 312.073759 271.721799 310.862702 272.751632 305.099135 275.618932 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 305.099135 275.618932 
+C 295.549531 280.369735 294.774957 285.407392 293.145641 287.889733 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 293.145641 287.889733 
+C 290.876914 291.346248 291.522834 292.651828 293.227241 294.808141 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 293.227241 294.808141 
+L 294.702444 295.751873 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 294.702444 295.751873 
+L 296.704505 295.542155 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 296.704505 295.542155 
+C 297.617277 294.707317 298.816237 293.41974 299.654911 291.55751 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 299.654911 291.55751 
+C 302.084823 286.16205 303.93418 287.531643 308.084642 290.089483 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 308.084642 290.089483 
+C 310.891582 291.819339 308.582215 294.395802 309.313975 296.311124 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 309.313975 296.311124 
+C 309.63873 297.161128 310.410363 298.433589 310.156948 299.666614 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 310.156948 299.666614 
+C 309.800067 301.403122 313.637753 305.369487 312.123891 305.818343 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 312.123891 305.818343 
+C 306.384905 307.519971 311.338872 311.798598 308.295385 314.521646 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 308.295385 314.521646 
+C 303.420775 318.883028 305.284496 320.857054 305.807502 327.09793 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 305.807502 327.09793 
+C 306.048415 329.972604 307.112365 334.88161 308.201638 338.144271 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 308.201638 338.144271 
+C 309.279927 341.374056 310.162175 344.425505 310.162175 344.92528 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 310.162175 344.92528 
+C 310.162175 345.425047 311.483012 348.450181 313.097382 351.647795 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 313.097382 351.647795 
+C 318.825148 362.992917 326.942127 368.848515 338.513712 369.9832 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 338.513712 369.9832 
+C 341.058774 370.232773 343.594715 370.768711 344.149147 371.174172 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 344.149147 371.174172 
+C 344.73541 371.602937 345.582463 374.24734 346.173589 377.494271 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 346.173589 377.494271 
+C 346.732607 380.564838 347.520466 383.963824 347.92436 385.047555 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 347.92436 385.047555 
+C 349.678595 389.754452 355.97219 401.635295 357.666356 403.438183 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 357.666356 403.438183 
+C 358.684726 404.521922 359.731016 406.147515 359.991436 407.050636 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 359.991436 407.050636 
+C 360.251838 407.953741 361.303119 410.022686 362.327575 411.648287 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 362.327575 411.648287 
+C 363.35204 413.273879 364.391974 415.41672 364.638535 416.410147 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 364.638535 416.410147 
+C 364.885097 417.403565 365.277383 418.196912 365.510279 418.173147 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 365.510279 418.173147 
+C 365.743184 418.149323 368.876701 420.687424 370.691748 420.192707 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path398">
+    <path d="M 370.691748 420.192707 
+L 370.691774 420.192707 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path400">
+    <path d="M 463.016101 155.380539 
+C 449.155701 179.682433 447.75146 186.945089 433.231046 205.992512 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path400">
+    <path d="M 433.231046 205.992512 
+C 418.71064 225.039952 408.503838 243.741776 408.503838 243.741776 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path400">
+    <path d="M 408.503838 243.741776 
+C 408.503838 243.741776 426.212477 259.686536 439.412854 272.822693 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path400">
+    <path d="M 439.412854 272.822693 
+C 452.613223 285.958858 466.77324 295.628198 479.313578 300.225857 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path400">
+    <path d="M 479.313578 300.225857 
+C 491.853932 304.823507 495.983228 303.41275 495.983228 303.41275 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path402">
+    <path d="M 314.007666 306.723839 
+C 321.379879 310.147471 326.130858 300.528698 334.322205 308.191111 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path402">
+    <path d="M 334.322205 308.191111 
+C 345.134776 312.592918 349.885764 320.092296 349.885764 320.092296 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path402">
+    <path d="M 349.885764 320.092296 
+C 349.885764 320.092296 355.947356 330.526218 358.240934 343.405587 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path402">
+    <path d="M 358.240934 343.405587 
+C 359.551547 350.089816 356.438835 351.068 354.309089 362.480097 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path402">
+    <path d="M 354.309089 362.480097 
+C 344.970953 368.512203 341.858241 369.81644 341.858241 369.81644 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path404">
+    <path d="M 491.115201 306.936837 
+C 478.911724 302.717098 470.560061 301.556652 459.082223 301.344359 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path404">
+    <path d="M 459.082223 301.344359 
+C 447.604386 301.132057 435.597044 300.479372 417.776542 304.420219 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path404">
+    <path d="M 417.776542 304.420219 
+C 387.42951 324.83279 366.074195 323.714288 334.322205 326.510535 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path404">
+    <path d="M 334.322205 326.510535 
+C 311.994233 328.476844 322.738077 345.841899 312.475453 354.054336 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path406">
+    <path d="M 395.297256 409.838537 
+C 366.355183 403.127557 349.776709 370.411528 357.082479 356.989567 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path406">
+    <path d="M 357.082479 356.989567 
+C 340.785002 343.567607 341.06599 335.178882 342.470948 328.747523 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path408">
+    <path d="M 210.621846 324.550149 
+C 211.776879 314.369625 214.970297 303.256108 218.452484 294.154064 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path408">
+    <path d="M 218.452484 294.154064 
+C 221.934671 285.05202 225.70561 277.96145 228.015685 275.826821 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path408">
+    <path d="M 228.015685 275.826821 
+C 241.329999 263.523682 252.699742 255.569904 263.743119 249.2251 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path408">
+    <path d="M 263.743119 249.2251 
+C 274.786497 242.880287 285.503509 238.144449 297.512377 232.277182 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path408">
+    <path d="M 297.512377 232.277182 
+C 315.917295 217.03767 325.119746 215.429828 333.37386 215.429828 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path408">
+    <path d="M 333.37386 215.429828 
+C 341.627975 215.429828 359.33041 211.025747 377.032845 195.64642 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 365.51221 420.464258 
+C 361.271608 417.758853 356.354791 404.61403 348.652748 393.620337 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 348.652748 393.620337 
+C 339.661032 366.496787 336.174057 375.451122 327.569931 368.558291 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 327.569931 368.558291 
+C 323.939339 365.649794 318.970982 361.367282 316.529167 359.041634 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 316.529167 359.041634 
+L 312.089498 354.813146 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 312.089498 354.813146 
+L 308.390127 358.025911 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 308.390127 358.025911 
+C 292.985561 371.404208 288.149997 370.999636 280.371927 373.207767 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 280.371927 373.207767 
+C 270.901242 375.896429 257.220927 372.663934 238.785257 365.098671 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 238.785257 365.098671 
+C 220.279224 357.504526 213.960222 355.05647 211.281236 333.904022 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 211.281236 333.904022 
+L 210.148466 324.960005 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 210.148466 324.960005 
+L 204.836951 324.548454 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 204.836951 324.548454 
+C 201.915611 324.322084 195.218805 324.127399 189.955155 324.115822 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 189.955155 324.115822 
+C 176.422444 324.086042 161.275752 323.059531 155.560411 321.784881 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 155.560411 321.784881 
+C 144.984597 319.426256 132.125186 312.81334 124.499592 305.811909 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 124.499592 305.811909 
+C 110.7244 293.164211 102.687874 271.836909 103.6965 250.604709 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 103.6965 250.604709 
+C 104.471302 234.294586 107.268244 223.623255 114.639117 208.854586 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 114.639117 208.854586 
+C 121.79702 194.512667 128.804479 183.513723 139.534177 169.77914 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 139.534177 169.77914 
+C 151.916449 153.92918 157.725217 148.334471 175.992401 134.664338 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 175.992401 134.664338 
+C 192.211389 122.526952 203.960057 115.888777 232.196343 102.908231 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 232.196343 102.908231 
+C 256.469947 91.749381 261.294594 90.046562 275.197766 87.731232 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 275.197766 87.731232 
+C 281.85835 86.622033 290.27799 84.827307 293.908094 83.742972 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 293.908094 83.742972 
+C 304.851486 80.474095 308.443293 79.932536 324.268942 79.165219 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 324.268942 79.165219 
+C 332.618177 78.760405 342.376678 78.145696 345.954484 77.799199 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 345.954484 77.799199 
+C 363.203348 76.128744 368.573256 77.084874 392.250861 86.042447 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 392.250861 86.042447 
+C 428.561051 99.779111 435.027404 104.713133 463.172793 140.158072 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 463.172793 140.158072 
+C 480.834352 162.400174 486.99737 172.740771 502.111709 205.491638 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 502.111709 205.491638 
+C 514.099014 231.466629 516.512126 241.249326 515.822633 261.075449 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 515.822633 261.075449 
+C 515.429681 272.374299 514.412238 276.766904 510.269708 285.048933 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 510.269708 285.048933 
+C 507.230857 291.124425 505.859964 292.868441 497.079632 301.82895 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 497.079632 301.82895 
+C 492.455217 306.548263 489.156115 310.518974 488.34692 312.339403 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 488.34692 312.339403 
+C 487.297486 314.700275 486.906203 317.864519 486.320328 328.728204 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 486.320328 328.728204 
+C 485.508317 343.785236 481.95366 349.166804 478.470605 357.269189 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 478.470605 357.269189 
+C 463.297089 379.079875 451.587131 390.164048 428.735192 397.8147 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 428.735192 397.8147 
+C 423.131208 399.690864 412.718703 398.094321 404.850957 407.321919 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 404.850957 407.321919 
+C 387.096814 407.368225 394.890134 418.941805 389.958429 420.74388 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 389.958429 420.74388 
+C 377.594821 421.303131 372.255994 421.303131 365.51221 420.464258 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path410">
+    <path d="M 365.51221 420.464258 
+L 365.51221 420.464258 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="path412">
+    <path d="M 383.77663 90.507724 
+C 378.64289 107.691759 380.404737 126.579243 361.016356 143.077072 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path412">
+    <path d="M 361.016356 143.077072 
+C 334.322205 152.025048 312.999184 147.930319 295.264454 149.788052 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path412">
+    <path d="M 295.264454 149.788052 
+C 254.239761 150.067674 219.519612 173.05471 200.851467 189.774312 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path412">
+    <path d="M 200.851467 189.774312 
+C 178.65317 200.400025 171.628397 219.973723 171.628397 219.973723 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #a6a6a6; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="path414">
+    <path d="M 330.06047 79.638461 
+C 330.06047 79.638461 330.40544 95.52268 326.735447 99.735322 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path414">
+    <path d="M 326.735447 99.735322 
+C 318.650762 109.015408 296.007307 122.31418 294.140485 128.816239 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path414">
+    <path d="M 294.140485 128.816239 
+C 292.27367 135.318306 295.716625 139.281249 291.049589 146.712183 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path414">
+    <path d="M 291.049589 146.712183 
+C 268.289315 172.996862 268.289315 196.485293 282.619858 214.940488 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path416">
+    <path d="M 353.991574 86.592991 
+C 353.710586 94.981716 357.644464 98.057577 358.768425 105.327808 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path416">
+    <path d="M 358.768425 105.327808 
+C 356.80149 111.479537 353.991574 114.555406 346.123828 120.707135 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path416">
+    <path d="M 346.123828 120.707135 
+C 333.989939 124.822946 322.278935 132.700303 312.966889 144.754817 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path416">
+    <path d="M 312.966889 144.754817 
+C 291.049589 172.996862 298.002954 185.942125 313.247878 203.755516 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path418">
+    <path d="M 251.148857 130.773605 
+C 242.578636 136.366092 246.091018 147.830686 250.024895 162.091519 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path418">
+    <path d="M 250.024895 162.091519 
+C 252.65417 171.623015 232.34592 176.926048 226.14066 182.504081 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path418">
+    <path d="M 226.14066 182.504081 
+C 208.157229 193.689045 205.628309 197.324165 191.501758 210.777424 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path418">
+    <path d="M 191.501758 210.777424 
+C 178.129616 223.51223 163.781354 232.396755 163.479654 237.590047 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path420">
+    <path d="M 233.727418 271.704191 
+C 209.281198 268.62833 189.049844 270.585697 189.049844 270.585697 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path422">
+    <path d="M 247.214988 261.078477 
+C 240.214442 237.856808 240.453366 205.035476 240.453366 205.035476 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path424">
+    <path d="M 233.165433 273.102314 
+C 224.735702 254.92674 215.743986 235.912302 215.743986 235.912302 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path426">
+    <path d="M 180.058128 191.172428 
+C 169.099478 179.707842 167.975517 184.181826 153.925962 185.30032 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path426">
+    <path d="M 153.925962 185.30032 
+C 141.324964 182.51372 133.128813 217.652588 131.727673 219.973723 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path426">
+    <path d="M 131.727673 219.973723 
+C 130.603704 238.708541 123.859919 254.92674 113.043267 269.591717 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path428">
+    <path d="M 225.052154 344.365492 
+C 230.652598 329.271407 236.352748 318.795181 242.858056 309.578572 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path428">
+    <path d="M 242.858056 309.578572 
+C 258.735614 287.083526 293.578508 274.220808 344.437882 253.528625 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path428">
+    <path d="M 344.437882 253.528625 
+C 362.828015 240.839814 352.867613 231.717939 384.057618 222.490341 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path428">
+    <path d="M 384.057618 222.490341 
+C 394.874901 219.290034 389.677441 222.210711 396.983202 214.101616 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path430">
+    <path d="M 257.049668 357.269189 
+C 271.099223 330.425268 304.712025 314.267492 327.724069 297.907364 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="path430">
+    <path d="M 327.724069 297.907364 
+C 355.202134 278.372162 370.540418 282.351454 398.38816 262.756223 
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.7; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 525.714965 430.67073 
+L 507.839215 430.67073 
+L 507.839215 412.79498 
+L 525.714965 412.79498 
+L 525.714965 430.67073 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 525.714965 390.450292 
+L 507.839215 390.450292 
+L 507.839215 372.574542 
+L 525.714965 372.574542 
+L 525.714965 390.450292 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 525.714965 350.229854 
+L 507.839215 350.229854 
+L 507.839215 332.354104 
+L 525.714965 332.354104 
+L 525.714965 350.229854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 525.714965 310.009416 
+L 507.839215 310.009416 
+L 507.839215 292.133666 
+L 525.714965 292.133666 
+L 525.714965 310.009416 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 525.714965 269.788978 
+L 507.839215 269.788978 
+L 507.839215 251.913228 
+L 525.714965 251.913228 
+L 525.714965 269.788978 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 525.714965 229.56854 
+L 507.839215 229.56854 
+L 507.839215 211.69279 
+L 525.714965 211.69279 
+L 525.714965 229.56854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 525.714965 189.348102 
+L 507.839215 189.348102 
+L 507.839215 171.472352 
+L 525.714965 171.472352 
+L 525.714965 189.348102 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 525.714965 149.127664 
+L 507.839215 149.127664 
+L 507.839215 131.251914 
+L 525.714965 131.251914 
+L 525.714965 149.127664 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 525.714965 108.907226 
+L 507.839215 108.907226 
+L 507.839215 91.031476 
+L 525.714965 91.031476 
+L 525.714965 108.907226 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 485.494527 430.67073 
+L 467.618777 430.67073 
+L 467.618777 412.79498 
+L 485.494527 412.79498 
+L 485.494527 430.67073 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 485.494527 390.450292 
+L 467.618777 390.450292 
+L 467.618777 372.574542 
+L 485.494527 372.574542 
+L 485.494527 390.450292 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 485.494527 350.229854 
+L 467.618777 350.229854 
+L 467.618777 332.354104 
+L 485.494527 332.354104 
+L 485.494527 350.229854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 485.494527 310.009416 
+L 467.618777 310.009416 
+L 467.618777 292.133666 
+L 485.494527 292.133666 
+L 485.494527 310.009416 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 485.494527 269.788978 
+L 467.618777 269.788978 
+L 467.618777 251.913228 
+L 485.494527 251.913228 
+L 485.494527 269.788978 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 485.494527 229.56854 
+L 467.618777 229.56854 
+L 467.618777 211.69279 
+L 485.494527 211.69279 
+L 485.494527 229.56854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 485.494527 189.348102 
+L 467.618777 189.348102 
+L 467.618777 171.472352 
+L 485.494527 171.472352 
+L 485.494527 189.348102 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 485.494527 149.127664 
+L 467.618777 149.127664 
+L 467.618777 131.251914 
+L 485.494527 131.251914 
+L 485.494527 149.127664 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 485.494527 108.907226 
+L 467.618777 108.907226 
+L 467.618777 91.031476 
+L 485.494527 91.031476 
+L 485.494527 108.907226 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 445.274089 430.67073 
+L 427.398339 430.67073 
+L 427.398339 412.79498 
+L 445.274089 412.79498 
+L 445.274089 430.67073 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 445.274089 390.450292 
+L 427.398339 390.450292 
+L 427.398339 372.574542 
+L 445.274089 372.574542 
+L 445.274089 390.450292 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 445.274089 350.229854 
+L 427.398339 350.229854 
+L 427.398339 332.354104 
+L 445.274089 332.354104 
+L 445.274089 350.229854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 445.274089 310.009416 
+L 427.398339 310.009416 
+L 427.398339 292.133666 
+L 445.274089 292.133666 
+L 445.274089 310.009416 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 445.274089 269.788978 
+L 427.398339 269.788978 
+L 427.398339 251.913228 
+L 445.274089 251.913228 
+L 445.274089 269.788978 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 445.274089 229.56854 
+L 427.398339 229.56854 
+L 427.398339 211.69279 
+L 445.274089 211.69279 
+L 445.274089 229.56854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 445.274089 189.348102 
+L 427.398339 189.348102 
+L 427.398339 171.472352 
+L 445.274089 171.472352 
+L 445.274089 189.348102 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 445.274089 149.127664 
+L 427.398339 149.127664 
+L 427.398339 131.251914 
+L 445.274089 131.251914 
+L 445.274089 149.127664 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 445.274089 108.907226 
+L 427.398339 108.907226 
+L 427.398339 91.031476 
+L 445.274089 91.031476 
+L 445.274089 108.907226 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 405.053651 430.67073 
+L 387.177901 430.67073 
+L 387.177901 412.79498 
+L 405.053651 412.79498 
+L 405.053651 430.67073 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 405.053651 390.450292 
+L 387.177901 390.450292 
+L 387.177901 372.574542 
+L 405.053651 372.574542 
+L 405.053651 390.450292 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 405.053651 350.229854 
+L 387.177901 350.229854 
+L 387.177901 332.354104 
+L 405.053651 332.354104 
+L 405.053651 350.229854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 405.053651 310.009416 
+L 387.177901 310.009416 
+L 387.177901 292.133666 
+L 405.053651 292.133666 
+L 405.053651 310.009416 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 405.053651 269.788978 
+L 387.177901 269.788978 
+L 387.177901 251.913228 
+L 405.053651 251.913228 
+L 405.053651 269.788978 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 405.053651 229.56854 
+L 387.177901 229.56854 
+L 387.177901 211.69279 
+L 405.053651 211.69279 
+L 405.053651 229.56854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 405.053651 189.348102 
+L 387.177901 189.348102 
+L 387.177901 171.472352 
+L 405.053651 171.472352 
+L 405.053651 189.348102 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 405.053651 149.127664 
+L 387.177901 149.127664 
+L 387.177901 131.251914 
+L 405.053651 131.251914 
+L 405.053651 149.127664 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 405.053651 108.907226 
+L 387.177901 108.907226 
+L 387.177901 91.031476 
+L 405.053651 91.031476 
+L 405.053651 108.907226 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 364.833213 430.67073 
+L 346.957463 430.67073 
+L 346.957463 412.79498 
+L 364.833213 412.79498 
+L 364.833213 430.67073 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 364.833213 390.450292 
+L 346.957463 390.450292 
+L 346.957463 372.574542 
+L 364.833213 372.574542 
+L 364.833213 390.450292 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 364.833213 350.229854 
+L 346.957463 350.229854 
+L 346.957463 332.354104 
+L 364.833213 332.354104 
+L 364.833213 350.229854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 364.833213 310.009416 
+L 346.957463 310.009416 
+L 346.957463 292.133666 
+L 364.833213 292.133666 
+L 364.833213 310.009416 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 364.833213 269.788978 
+L 346.957463 269.788978 
+L 346.957463 251.913228 
+L 364.833213 251.913228 
+L 364.833213 269.788978 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 364.833213 229.56854 
+L 346.957463 229.56854 
+L 346.957463 211.69279 
+L 364.833213 211.69279 
+L 364.833213 229.56854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_44">
+    <path d="M 364.833213 189.348102 
+L 346.957463 189.348102 
+L 346.957463 171.472352 
+L 364.833213 171.472352 
+L 364.833213 189.348102 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 364.833213 149.127664 
+L 346.957463 149.127664 
+L 346.957463 131.251914 
+L 364.833213 131.251914 
+L 364.833213 149.127664 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_46">
+    <path d="M 364.833213 108.907226 
+L 346.957463 108.907226 
+L 346.957463 91.031476 
+L 364.833213 91.031476 
+L 364.833213 108.907226 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_47">
+    <path d="M 324.612775 430.67073 
+L 306.737025 430.67073 
+L 306.737025 412.79498 
+L 324.612775 412.79498 
+L 324.612775 430.67073 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_48">
+    <path d="M 324.612775 390.450292 
+L 306.737025 390.450292 
+L 306.737025 372.574542 
+L 324.612775 372.574542 
+L 324.612775 390.450292 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_49">
+    <path d="M 324.612775 350.229854 
+L 306.737025 350.229854 
+L 306.737025 332.354104 
+L 324.612775 332.354104 
+L 324.612775 350.229854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_50">
+    <path d="M 324.612775 310.009416 
+L 306.737025 310.009416 
+L 306.737025 292.133666 
+L 324.612775 292.133666 
+L 324.612775 310.009416 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_51">
+    <path d="M 324.612775 269.788978 
+L 306.737025 269.788978 
+L 306.737025 251.913228 
+L 324.612775 251.913228 
+L 324.612775 269.788978 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_52">
+    <path d="M 324.612775 229.56854 
+L 306.737025 229.56854 
+L 306.737025 211.69279 
+L 324.612775 211.69279 
+L 324.612775 229.56854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_53">
+    <path d="M 324.612775 189.348102 
+L 306.737025 189.348102 
+L 306.737025 171.472352 
+L 324.612775 171.472352 
+L 324.612775 189.348102 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_54">
+    <path d="M 324.612775 149.127664 
+L 306.737025 149.127664 
+L 306.737025 131.251914 
+L 324.612775 131.251914 
+L 324.612775 149.127664 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_55">
+    <path d="M 324.612775 108.907226 
+L 306.737025 108.907226 
+L 306.737025 91.031476 
+L 324.612775 91.031476 
+L 324.612775 108.907226 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_56">
+    <path d="M 284.392337 430.67073 
+L 266.516587 430.67073 
+L 266.516587 412.79498 
+L 284.392337 412.79498 
+L 284.392337 430.67073 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_57">
+    <path d="M 284.392337 390.450292 
+L 266.516587 390.450292 
+L 266.516587 372.574542 
+L 284.392337 372.574542 
+L 284.392337 390.450292 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_58">
+    <path d="M 284.392337 350.229854 
+L 266.516587 350.229854 
+L 266.516587 332.354104 
+L 284.392337 332.354104 
+L 284.392337 350.229854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_59">
+    <path d="M 284.392337 310.009416 
+L 266.516587 310.009416 
+L 266.516587 292.133666 
+L 284.392337 292.133666 
+L 284.392337 310.009416 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_60">
+    <path d="M 284.392337 269.788978 
+L 266.516587 269.788978 
+L 266.516587 251.913228 
+L 284.392337 251.913228 
+L 284.392337 269.788978 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_61">
+    <path d="M 284.392337 229.56854 
+L 266.516587 229.56854 
+L 266.516587 211.69279 
+L 284.392337 211.69279 
+L 284.392337 229.56854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_62">
+    <path d="M 284.392337 189.348102 
+L 266.516587 189.348102 
+L 266.516587 171.472352 
+L 284.392337 171.472352 
+L 284.392337 189.348102 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_63">
+    <path d="M 284.392337 149.127664 
+L 266.516587 149.127664 
+L 266.516587 131.251914 
+L 284.392337 131.251914 
+L 284.392337 149.127664 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_64">
+    <path d="M 284.392337 108.907226 
+L 266.516587 108.907226 
+L 266.516587 91.031476 
+L 284.392337 91.031476 
+L 284.392337 108.907226 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_65">
+    <path d="M 244.171899 430.67073 
+L 226.296149 430.67073 
+L 226.296149 412.79498 
+L 244.171899 412.79498 
+L 244.171899 430.67073 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_66">
+    <path d="M 244.171899 390.450292 
+L 226.296149 390.450292 
+L 226.296149 372.574542 
+L 244.171899 372.574542 
+L 244.171899 390.450292 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_67">
+    <path d="M 244.171899 350.229854 
+L 226.296149 350.229854 
+L 226.296149 332.354104 
+L 244.171899 332.354104 
+L 244.171899 350.229854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_68">
+    <path d="M 244.171899 310.009416 
+L 226.296149 310.009416 
+L 226.296149 292.133666 
+L 244.171899 292.133666 
+L 244.171899 310.009416 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_69">
+    <path d="M 244.171899 269.788978 
+L 226.296149 269.788978 
+L 226.296149 251.913228 
+L 244.171899 251.913228 
+L 244.171899 269.788978 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_70">
+    <path d="M 244.171899 229.56854 
+L 226.296149 229.56854 
+L 226.296149 211.69279 
+L 244.171899 211.69279 
+L 244.171899 229.56854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_71">
+    <path d="M 244.171899 189.348102 
+L 226.296149 189.348102 
+L 226.296149 171.472352 
+L 244.171899 171.472352 
+L 244.171899 189.348102 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_72">
+    <path d="M 244.171899 149.127664 
+L 226.296149 149.127664 
+L 226.296149 131.251914 
+L 244.171899 131.251914 
+L 244.171899 149.127664 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_73">
+    <path d="M 244.171899 108.907226 
+L 226.296149 108.907226 
+L 226.296149 91.031476 
+L 244.171899 91.031476 
+L 244.171899 108.907226 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_74">
+    <path d="M 203.951461 430.67073 
+L 186.075711 430.67073 
+L 186.075711 412.79498 
+L 203.951461 412.79498 
+L 203.951461 430.67073 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_75">
+    <path d="M 203.951461 390.450292 
+L 186.075711 390.450292 
+L 186.075711 372.574542 
+L 203.951461 372.574542 
+L 203.951461 390.450292 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_76">
+    <path d="M 203.951461 350.229854 
+L 186.075711 350.229854 
+L 186.075711 332.354104 
+L 203.951461 332.354104 
+L 203.951461 350.229854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_77">
+    <path d="M 203.951461 310.009416 
+L 186.075711 310.009416 
+L 186.075711 292.133666 
+L 203.951461 292.133666 
+L 203.951461 310.009416 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_78">
+    <path d="M 203.951461 269.788978 
+L 186.075711 269.788978 
+L 186.075711 251.913228 
+L 203.951461 251.913228 
+L 203.951461 269.788978 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_79">
+    <path d="M 203.951461 229.56854 
+L 186.075711 229.56854 
+L 186.075711 211.69279 
+L 203.951461 211.69279 
+L 203.951461 229.56854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_80">
+    <path d="M 203.951461 189.348102 
+L 186.075711 189.348102 
+L 186.075711 171.472352 
+L 203.951461 171.472352 
+L 203.951461 189.348102 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_81">
+    <path d="M 203.951461 149.127664 
+L 186.075711 149.127664 
+L 186.075711 131.251914 
+L 203.951461 131.251914 
+L 203.951461 149.127664 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_82">
+    <path d="M 203.951461 108.907226 
+L 186.075711 108.907226 
+L 186.075711 91.031476 
+L 203.951461 91.031476 
+L 203.951461 108.907226 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_83">
+    <path d="M 163.731023 430.67073 
+L 145.855273 430.67073 
+L 145.855273 412.79498 
+L 163.731023 412.79498 
+L 163.731023 430.67073 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_84">
+    <path d="M 163.731023 390.450292 
+L 145.855273 390.450292 
+L 145.855273 372.574542 
+L 163.731023 372.574542 
+L 163.731023 390.450292 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_85">
+    <path d="M 163.731023 350.229854 
+L 145.855273 350.229854 
+L 145.855273 332.354104 
+L 163.731023 332.354104 
+L 163.731023 350.229854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_86">
+    <path d="M 163.731023 310.009416 
+L 145.855273 310.009416 
+L 145.855273 292.133666 
+L 163.731023 292.133666 
+L 163.731023 310.009416 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_87">
+    <path d="M 163.731023 269.788978 
+L 145.855273 269.788978 
+L 145.855273 251.913228 
+L 163.731023 251.913228 
+L 163.731023 269.788978 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_88">
+    <path d="M 163.731023 229.56854 
+L 145.855273 229.56854 
+L 145.855273 211.69279 
+L 163.731023 211.69279 
+L 163.731023 229.56854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_89">
+    <path d="M 163.731023 189.348102 
+L 145.855273 189.348102 
+L 145.855273 171.472352 
+L 163.731023 171.472352 
+L 163.731023 189.348102 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_90">
+    <path d="M 163.731023 149.127664 
+L 145.855273 149.127664 
+L 145.855273 131.251914 
+L 163.731023 131.251914 
+L 163.731023 149.127664 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_91">
+    <path d="M 163.731023 108.907226 
+L 145.855273 108.907226 
+L 145.855273 91.031476 
+L 163.731023 91.031476 
+L 163.731023 108.907226 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_92">
+    <path d="M 123.510586 430.67073 
+L 105.634835 430.67073 
+L 105.634835 412.79498 
+L 123.510586 412.79498 
+L 123.510586 430.67073 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_93">
+    <path d="M 123.510586 390.450292 
+L 105.634835 390.450292 
+L 105.634835 372.574542 
+L 123.510586 372.574542 
+L 123.510586 390.450292 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_94">
+    <path d="M 123.510586 350.229854 
+L 105.634835 350.229854 
+L 105.634835 332.354104 
+L 123.510586 332.354104 
+L 123.510586 350.229854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_95">
+    <path d="M 123.510586 310.009416 
+L 105.634835 310.009416 
+L 105.634835 292.133666 
+L 123.510586 292.133666 
+L 123.510586 310.009416 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_96">
+    <path d="M 123.510586 269.788978 
+L 105.634835 269.788978 
+L 105.634835 251.913228 
+L 123.510586 251.913228 
+L 123.510586 269.788978 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_97">
+    <path d="M 123.510586 229.56854 
+L 105.634835 229.56854 
+L 105.634835 211.69279 
+L 123.510586 211.69279 
+L 123.510586 229.56854 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_98">
+    <path d="M 123.510586 189.348102 
+L 105.634835 189.348102 
+L 105.634835 171.472352 
+L 123.510586 171.472352 
+L 123.510586 189.348102 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_99">
+    <path d="M 123.510586 149.127664 
+L 105.634835 149.127664 
+L 105.634835 131.251914 
+L 123.510586 131.251914 
+L 123.510586 149.127664 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_100">
+    <path d="M 123.510586 108.907226 
+L 105.634835 108.907226 
+L 105.634835 91.031476 
+L 123.510586 91.031476 
+L 123.510586 108.907226 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: none; opacity: 0.8; stroke: #d7d0c6; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_101">
+    <path d="M 324.612775 189.348102 
+L 306.737025 189.348102 
+L 306.737025 171.472352 
+L 324.612775 171.472352 
+z
+" clip-path="url(#pcbfacf3caf)" style="fill: #d85d3b; opacity: 0.96; stroke: #142126; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_102">
+    <path d="M 183.969714 135.240468 
+Q 248.875756 157.500718 312.19545 179.216911 
+" style="fill: none; stroke: #d85d3b; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 308.433644 175.389534 
+L 312.19545 179.216911 
+L 306.876465 179.92993 
+" style="fill: none; stroke: #d85d3b; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <!-- target voxel -->
+    <g style="fill: #142126" transform="translate(123.401384 130.094227) scale(0.12 -0.12)">
+     <defs>
+      <path id="DejaVuSans-74" d="M 1172 4494 
+L 1172 3500 
+L 2356 3500 
+L 2356 3053 
+L 1172 3053 
+L 1172 1153 
+Q 1172 725 1289 603 
+Q 1406 481 1766 481 
+L 2356 481 
+L 2356 0 
+L 1766 0 
+Q 1100 0 847 248 
+Q 594 497 594 1153 
+L 594 3053 
+L 172 3053 
+L 172 3500 
+L 594 3500 
+L 594 4494 
+L 1172 4494 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-61" d="M 2194 1759 
+Q 1497 1759 1228 1600 
+Q 959 1441 959 1056 
+Q 959 750 1161 570 
+Q 1363 391 1709 391 
+Q 2188 391 2477 730 
+Q 2766 1069 2766 1631 
+L 2766 1759 
+L 2194 1759 
+z
+M 3341 1997 
+L 3341 0 
+L 2766 0 
+L 2766 531 
+Q 2569 213 2275 61 
+Q 1981 -91 1556 -91 
+Q 1019 -91 701 211 
+Q 384 513 384 1019 
+Q 384 1609 779 1909 
+Q 1175 2209 1959 2209 
+L 2766 2209 
+L 2766 2266 
+Q 2766 2663 2505 2880 
+Q 2244 3097 1772 3097 
+Q 1472 3097 1187 3025 
+Q 903 2953 641 2809 
+L 641 3341 
+Q 956 3463 1253 3523 
+Q 1550 3584 1831 3584 
+Q 2591 3584 2966 3190 
+Q 3341 2797 3341 1997 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-72" d="M 2631 2963 
+Q 2534 3019 2420 3045 
+Q 2306 3072 2169 3072 
+Q 1681 3072 1420 2755 
+Q 1159 2438 1159 1844 
+L 1159 0 
+L 581 0 
+L 581 3500 
+L 1159 3500 
+L 1159 2956 
+Q 1341 3275 1631 3429 
+Q 1922 3584 2338 3584 
+Q 2397 3584 2469 3576 
+Q 2541 3569 2628 3553 
+L 2631 2963 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-67" d="M 2906 1791 
+Q 2906 2416 2648 2759 
+Q 2391 3103 1925 3103 
+Q 1463 3103 1205 2759 
+Q 947 2416 947 1791 
+Q 947 1169 1205 825 
+Q 1463 481 1925 481 
+Q 2391 481 2648 825 
+Q 2906 1169 2906 1791 
+z
+M 3481 434 
+Q 3481 -459 3084 -895 
+Q 2688 -1331 1869 -1331 
+Q 1566 -1331 1297 -1286 
+Q 1028 -1241 775 -1147 
+L 775 -588 
+Q 1028 -725 1275 -790 
+Q 1522 -856 1778 -856 
+Q 2344 -856 2625 -561 
+Q 2906 -266 2906 331 
+L 2906 616 
+Q 2728 306 2450 153 
+Q 2172 0 1784 0 
+Q 1141 0 747 490 
+Q 353 981 353 1791 
+Q 353 2603 747 3093 
+Q 1141 3584 1784 3584 
+Q 2172 3584 2450 3431 
+Q 2728 3278 2906 2969 
+L 2906 3500 
+L 3481 3500 
+L 3481 434 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-65" d="M 3597 1894 
+L 3597 1613 
+L 953 1613 
+Q 991 1019 1311 708 
+Q 1631 397 2203 397 
+Q 2534 397 2845 478 
+Q 3156 559 3463 722 
+L 3463 178 
+Q 3153 47 2828 -22 
+Q 2503 -91 2169 -91 
+Q 1331 -91 842 396 
+Q 353 884 353 1716 
+Q 353 2575 817 3079 
+Q 1281 3584 2069 3584 
+Q 2775 3584 3186 3129 
+Q 3597 2675 3597 1894 
+z
+M 3022 2063 
+Q 3016 2534 2758 2815 
+Q 2500 3097 2075 3097 
+Q 1594 3097 1305 2825 
+Q 1016 2553 972 2059 
+L 3022 2063 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-20" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-76" d="M 191 3500 
+L 800 3500 
+L 1894 563 
+L 2988 3500 
+L 3597 3500 
+L 2284 0 
+L 1503 0 
+L 191 3500 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-6f" d="M 1959 3097 
+Q 1497 3097 1228 2736 
+Q 959 2375 959 1747 
+Q 959 1119 1226 758 
+Q 1494 397 1959 397 
+Q 2419 397 2687 759 
+Q 2956 1122 2956 1747 
+Q 2956 2369 2687 2733 
+Q 2419 3097 1959 3097 
+z
+M 1959 3584 
+Q 2709 3584 3137 3096 
+Q 3566 2609 3566 1747 
+Q 3566 888 3137 398 
+Q 2709 -91 1959 -91 
+Q 1206 -91 779 398 
+Q 353 888 353 1747 
+Q 353 2609 779 3096 
+Q 1206 3584 1959 3584 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-78" d="M 3513 3500 
+L 2247 1797 
+L 3578 0 
+L 2900 0 
+L 1881 1375 
+L 863 0 
+L 184 0 
+L 1544 1831 
+L 300 3500 
+L 978 3500 
+L 1906 2253 
+L 2834 3500 
+L 3513 3500 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-6c" d="M 603 4863 
+L 1178 4863 
+L 1178 0 
+L 603 0 
+L 603 4863 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#DejaVuSans-74"/>
+     <use xlink:href="#DejaVuSans-61" transform="translate(39.208984 0)"/>
+     <use xlink:href="#DejaVuSans-72" transform="translate(100.488281 0)"/>
+     <use xlink:href="#DejaVuSans-67" transform="translate(139.851562 0)"/>
+     <use xlink:href="#DejaVuSans-65" transform="translate(203.328125 0)"/>
+     <use xlink:href="#DejaVuSans-74" transform="translate(264.851562 0)"/>
+     <use xlink:href="#DejaVuSans-20" transform="translate(304.060547 0)"/>
+     <use xlink:href="#DejaVuSans-76" transform="translate(335.847656 0)"/>
+     <use xlink:href="#DejaVuSans-6f" transform="translate(395.027344 0)"/>
+     <use xlink:href="#DejaVuSans-78" transform="translate(453.083984 0)"/>
+     <use xlink:href="#DejaVuSans-65" transform="translate(509.138672 0)"/>
+     <use xlink:href="#DejaVuSans-6c" transform="translate(570.662109 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2"/>
+  <g id="text_2">
+   <!-- One voxel -->
+   <g style="fill: #142126" transform="translate(7.2 26.955937) scale(0.26 -0.26)">
+    <defs>
+     <path id="DejaVuSans-Bold-4f" d="M 2719 3878 
+Q 2169 3878 1866 3472 
+Q 1563 3066 1563 2328 
+Q 1563 1594 1866 1187 
+Q 2169 781 2719 781 
+Q 3272 781 3575 1187 
+Q 3878 1594 3878 2328 
+Q 3878 3066 3575 3472 
+Q 3272 3878 2719 3878 
+z
+M 2719 4750 
+Q 3844 4750 4481 4106 
+Q 5119 3463 5119 2328 
+Q 5119 1197 4481 553 
+Q 3844 -91 2719 -91 
+Q 1597 -91 958 553 
+Q 319 1197 319 2328 
+Q 319 3463 958 4106 
+Q 1597 4750 2719 4750 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-Bold-6e" d="M 4056 2131 
+L 4056 0 
+L 2931 0 
+L 2931 347 
+L 2931 1631 
+Q 2931 2084 2911 2256 
+Q 2891 2428 2841 2509 
+Q 2775 2619 2662 2680 
+Q 2550 2741 2406 2741 
+Q 2056 2741 1856 2470 
+Q 1656 2200 1656 1722 
+L 1656 0 
+L 538 0 
+L 538 3500 
+L 1656 3500 
+L 1656 2988 
+Q 1909 3294 2193 3439 
+Q 2478 3584 2822 3584 
+Q 3428 3584 3742 3212 
+Q 4056 2841 4056 2131 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-Bold-65" d="M 4031 1759 
+L 4031 1441 
+L 1416 1441 
+Q 1456 1047 1700 850 
+Q 1944 653 2381 653 
+Q 2734 653 3104 758 
+Q 3475 863 3866 1075 
+L 3866 213 
+Q 3469 63 3072 -14 
+Q 2675 -91 2278 -91 
+Q 1328 -91 801 392 
+Q 275 875 275 1747 
+Q 275 2603 792 3093 
+Q 1309 3584 2216 3584 
+Q 3041 3584 3536 3087 
+Q 4031 2591 4031 1759 
+z
+M 2881 2131 
+Q 2881 2450 2695 2645 
+Q 2509 2841 2209 2841 
+Q 1884 2841 1681 2658 
+Q 1478 2475 1428 2131 
+L 2881 2131 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-Bold-20" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-Bold-76" d="M 97 3500 
+L 1216 3500 
+L 2088 1081 
+L 2956 3500 
+L 4078 3500 
+L 2700 0 
+L 1472 0 
+L 97 3500 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-Bold-6f" d="M 2203 2784 
+Q 1831 2784 1636 2517 
+Q 1441 2250 1441 1747 
+Q 1441 1244 1636 976 
+Q 1831 709 2203 709 
+Q 2569 709 2762 976 
+Q 2956 1244 2956 1747 
+Q 2956 2250 2762 2517 
+Q 2569 2784 2203 2784 
+z
+M 2203 3584 
+Q 3106 3584 3614 3096 
+Q 4122 2609 4122 1747 
+Q 4122 884 3614 396 
+Q 3106 -91 2203 -91 
+Q 1297 -91 786 396 
+Q 275 884 275 1747 
+Q 275 2609 786 3096 
+Q 1297 3584 2203 3584 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-Bold-78" d="M 1422 1791 
+L 159 3500 
+L 1344 3500 
+L 2059 2463 
+L 2784 3500 
+L 3969 3500 
+L 2706 1797 
+L 4031 0 
+L 2847 0 
+L 2059 1106 
+L 1281 0 
+L 97 0 
+L 1422 1791 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-Bold-6c" d="M 538 4863 
+L 1656 4863 
+L 1656 0 
+L 538 0 
+L 538 4863 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#DejaVuSans-Bold-4f"/>
+    <use xlink:href="#DejaVuSans-Bold-6e" transform="translate(85.009766 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-65" transform="translate(156.201172 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-20" transform="translate(224.023438 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-76" transform="translate(258.837891 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-6f" transform="translate(324.023438 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-78" transform="translate(392.724609 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-65" transform="translate(457.226562 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-6c" transform="translate(525.048828 0)"/>
+   </g>
+  </g>
+  <g id="text_3">
+   <!-- Every study is now reduced to yes or no for this single location. -->
+   <g style="fill: #617174" transform="translate(7.2 49.635937) scale(0.115 -0.115)">
+    <defs>
+     <path id="DejaVuSans-45" d="M 628 4666 
+L 3578 4666 
+L 3578 4134 
+L 1259 4134 
+L 1259 2753 
+L 3481 2753 
+L 3481 2222 
+L 1259 2222 
+L 1259 531 
+L 3634 531 
+L 3634 0 
+L 628 0 
+L 628 4666 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-79" d="M 2059 -325 
+Q 1816 -950 1584 -1140 
+Q 1353 -1331 966 -1331 
+L 506 -1331 
+L 506 -850 
+L 844 -850 
+Q 1081 -850 1212 -737 
+Q 1344 -625 1503 -206 
+L 1606 56 
+L 191 3500 
+L 800 3500 
+L 1894 763 
+L 2988 3500 
+L 3597 3500 
+L 2059 -325 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-73" d="M 2834 3397 
+L 2834 2853 
+Q 2591 2978 2328 3040 
+Q 2066 3103 1784 3103 
+Q 1356 3103 1142 2972 
+Q 928 2841 928 2578 
+Q 928 2378 1081 2264 
+Q 1234 2150 1697 2047 
+L 1894 2003 
+Q 2506 1872 2764 1633 
+Q 3022 1394 3022 966 
+Q 3022 478 2636 193 
+Q 2250 -91 1575 -91 
+Q 1294 -91 989 -36 
+Q 684 19 347 128 
+L 347 722 
+Q 666 556 975 473 
+Q 1284 391 1588 391 
+Q 1994 391 2212 530 
+Q 2431 669 2431 922 
+Q 2431 1156 2273 1281 
+Q 2116 1406 1581 1522 
+L 1381 1569 
+Q 847 1681 609 1914 
+Q 372 2147 372 2553 
+Q 372 3047 722 3315 
+Q 1072 3584 1716 3584 
+Q 2034 3584 2315 3537 
+Q 2597 3491 2834 3397 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-75" d="M 544 1381 
+L 544 3500 
+L 1119 3500 
+L 1119 1403 
+Q 1119 906 1312 657 
+Q 1506 409 1894 409 
+Q 2359 409 2629 706 
+Q 2900 1003 2900 1516 
+L 2900 3500 
+L 3475 3500 
+L 3475 0 
+L 2900 0 
+L 2900 538 
+Q 2691 219 2414 64 
+Q 2138 -91 1772 -91 
+Q 1169 -91 856 284 
+Q 544 659 544 1381 
+z
+M 1991 3584 
+L 1991 3584 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-64" d="M 2906 2969 
+L 2906 4863 
+L 3481 4863 
+L 3481 0 
+L 2906 0 
+L 2906 525 
+Q 2725 213 2448 61 
+Q 2172 -91 1784 -91 
+Q 1150 -91 751 415 
+Q 353 922 353 1747 
+Q 353 2572 751 3078 
+Q 1150 3584 1784 3584 
+Q 2172 3584 2448 3432 
+Q 2725 3281 2906 2969 
+z
+M 947 1747 
+Q 947 1113 1208 752 
+Q 1469 391 1925 391 
+Q 2381 391 2643 752 
+Q 2906 1113 2906 1747 
+Q 2906 2381 2643 2742 
+Q 2381 3103 1925 3103 
+Q 1469 3103 1208 2742 
+Q 947 2381 947 1747 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-69" d="M 603 3500 
+L 1178 3500 
+L 1178 0 
+L 603 0 
+L 603 3500 
+z
+M 603 4863 
+L 1178 4863 
+L 1178 4134 
+L 603 4134 
+L 603 4863 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-6e" d="M 3513 2113 
+L 3513 0 
+L 2938 0 
+L 2938 2094 
+Q 2938 2591 2744 2837 
+Q 2550 3084 2163 3084 
+Q 1697 3084 1428 2787 
+Q 1159 2491 1159 1978 
+L 1159 0 
+L 581 0 
+L 581 3500 
+L 1159 3500 
+L 1159 2956 
+Q 1366 3272 1645 3428 
+Q 1925 3584 2291 3584 
+Q 2894 3584 3203 3211 
+Q 3513 2838 3513 2113 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-77" d="M 269 3500 
+L 844 3500 
+L 1563 769 
+L 2278 3500 
+L 2956 3500 
+L 3675 769 
+L 4391 3500 
+L 4966 3500 
+L 4050 0 
+L 3372 0 
+L 2619 2869 
+L 1863 0 
+L 1184 0 
+L 269 3500 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-63" d="M 3122 3366 
+L 3122 2828 
+Q 2878 2963 2633 3030 
+Q 2388 3097 2138 3097 
+Q 1578 3097 1268 2742 
+Q 959 2388 959 1747 
+Q 959 1106 1268 751 
+Q 1578 397 2138 397 
+Q 2388 397 2633 464 
+Q 2878 531 3122 666 
+L 3122 134 
+Q 2881 22 2623 -34 
+Q 2366 -91 2075 -91 
+Q 1284 -91 818 406 
+Q 353 903 353 1747 
+Q 353 2603 823 3093 
+Q 1294 3584 2113 3584 
+Q 2378 3584 2631 3529 
+Q 2884 3475 3122 3366 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-66" d="M 2375 4863 
+L 2375 4384 
+L 1825 4384 
+Q 1516 4384 1395 4259 
+Q 1275 4134 1275 3809 
+L 1275 3500 
+L 2222 3500 
+L 2222 3053 
+L 1275 3053 
+L 1275 0 
+L 697 0 
+L 697 3053 
+L 147 3053 
+L 147 3500 
+L 697 3500 
+L 697 3744 
+Q 697 4328 969 4595 
+Q 1241 4863 1831 4863 
+L 2375 4863 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-68" d="M 3513 2113 
+L 3513 0 
+L 2938 0 
+L 2938 2094 
+Q 2938 2591 2744 2837 
+Q 2550 3084 2163 3084 
+Q 1697 3084 1428 2787 
+Q 1159 2491 1159 1978 
+L 1159 0 
+L 581 0 
+L 581 4863 
+L 1159 4863 
+L 1159 2956 
+Q 1366 3272 1645 3428 
+Q 1925 3584 2291 3584 
+Q 2894 3584 3203 3211 
+Q 3513 2838 3513 2113 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-2e" d="M 684 794 
+L 1344 794 
+L 1344 0 
+L 684 0 
+L 684 794 
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#DejaVuSans-45"/>
+    <use xlink:href="#DejaVuSans-76" transform="translate(63.183594 0)"/>
+    <use xlink:href="#DejaVuSans-65" transform="translate(122.363281 0)"/>
+    <use xlink:href="#DejaVuSans-72" transform="translate(183.886719 0)"/>
+    <use xlink:href="#DejaVuSans-79" transform="translate(225 0)"/>
+    <use xlink:href="#DejaVuSans-20" transform="translate(284.179688 0)"/>
+    <use xlink:href="#DejaVuSans-73" transform="translate(315.966797 0)"/>
+    <use xlink:href="#DejaVuSans-74" transform="translate(368.066406 0)"/>
+    <use xlink:href="#DejaVuSans-75" transform="translate(407.275391 0)"/>
+    <use xlink:href="#DejaVuSans-64" transform="translate(470.654297 0)"/>
+    <use xlink:href="#DejaVuSans-79" transform="translate(534.130859 0)"/>
+    <use xlink:href="#DejaVuSans-20" transform="translate(593.310547 0)"/>
+    <use xlink:href="#DejaVuSans-69" transform="translate(625.097656 0)"/>
+    <use xlink:href="#DejaVuSans-73" transform="translate(652.880859 0)"/>
+    <use xlink:href="#DejaVuSans-20" transform="translate(704.980469 0)"/>
+    <use xlink:href="#DejaVuSans-6e" transform="translate(736.767578 0)"/>
+    <use xlink:href="#DejaVuSans-6f" transform="translate(800.146484 0)"/>
+    <use xlink:href="#DejaVuSans-77" transform="translate(861.328125 0)"/>
+    <use xlink:href="#DejaVuSans-20" transform="translate(943.115234 0)"/>
+    <use xlink:href="#DejaVuSans-72" transform="translate(974.902344 0)"/>
+    <use xlink:href="#DejaVuSans-65" transform="translate(1013.765625 0)"/>
+    <use xlink:href="#DejaVuSans-64" transform="translate(1075.289062 0)"/>
+    <use xlink:href="#DejaVuSans-75" transform="translate(1138.765625 0)"/>
+    <use xlink:href="#DejaVuSans-63" transform="translate(1202.144531 0)"/>
+    <use xlink:href="#DejaVuSans-65" transform="translate(1257.125 0)"/>
+    <use xlink:href="#DejaVuSans-64" transform="translate(1318.648438 0)"/>
+    <use xlink:href="#DejaVuSans-20" transform="translate(1382.125 0)"/>
+    <use xlink:href="#DejaVuSans-74" transform="translate(1413.912109 0)"/>
+    <use xlink:href="#DejaVuSans-6f" transform="translate(1453.121094 0)"/>
+    <use xlink:href="#DejaVuSans-20" transform="translate(1514.302734 0)"/>
+    <use xlink:href="#DejaVuSans-79" transform="translate(1546.089844 0)"/>
+    <use xlink:href="#DejaVuSans-65" transform="translate(1605.269531 0)"/>
+    <use xlink:href="#DejaVuSans-73" transform="translate(1666.792969 0)"/>
+    <use xlink:href="#DejaVuSans-20" transform="translate(1718.892578 0)"/>
+    <use xlink:href="#DejaVuSans-6f" transform="translate(1750.679688 0)"/>
+    <use xlink:href="#DejaVuSans-72" transform="translate(1811.861328 0)"/>
+    <use xlink:href="#DejaVuSans-20" transform="translate(1852.974609 0)"/>
+    <use xlink:href="#DejaVuSans-6e" transform="translate(1884.761719 0)"/>
+    <use xlink:href="#DejaVuSans-6f" transform="translate(1948.140625 0)"/>
+    <use xlink:href="#DejaVuSans-20" transform="translate(2009.322266 0)"/>
+    <use xlink:href="#DejaVuSans-66" transform="translate(2041.109375 0)"/>
+    <use xlink:href="#DejaVuSans-6f" transform="translate(2076.314453 0)"/>
+    <use xlink:href="#DejaVuSans-72" transform="translate(2137.496094 0)"/>
+    <use xlink:href="#DejaVuSans-20" transform="translate(2178.609375 0)"/>
+    <use xlink:href="#DejaVuSans-74" transform="translate(2210.396484 0)"/>
+    <use xlink:href="#DejaVuSans-68" transform="translate(2249.605469 0)"/>
+    <use xlink:href="#DejaVuSans-69" transform="translate(2312.984375 0)"/>
+    <use xlink:href="#DejaVuSans-73" transform="translate(2340.767578 0)"/>
+    <use xlink:href="#DejaVuSans-20" transform="translate(2392.867188 0)"/>
+    <use xlink:href="#DejaVuSans-73" transform="translate(2424.654297 0)"/>
+    <use xlink:href="#DejaVuSans-69" transform="translate(2476.753906 0)"/>
+    <use xlink:href="#DejaVuSans-6e" transform="translate(2504.537109 0)"/>
+    <use xlink:href="#DejaVuSans-67" transform="translate(2567.916016 0)"/>
+    <use xlink:href="#DejaVuSans-6c" transform="translate(2631.392578 0)"/>
+    <use xlink:href="#DejaVuSans-65" transform="translate(2659.175781 0)"/>
+    <use xlink:href="#DejaVuSans-20" transform="translate(2720.699219 0)"/>
+    <use xlink:href="#DejaVuSans-6c" transform="translate(2752.486328 0)"/>
+    <use xlink:href="#DejaVuSans-6f" transform="translate(2780.269531 0)"/>
+    <use xlink:href="#DejaVuSans-63" transform="translate(2841.451172 0)"/>
+    <use xlink:href="#DejaVuSans-61" transform="translate(2896.431641 0)"/>
+    <use xlink:href="#DejaVuSans-74" transform="translate(2957.710938 0)"/>
+    <use xlink:href="#DejaVuSans-69" transform="translate(2996.919922 0)"/>
+    <use xlink:href="#DejaVuSans-6f" transform="translate(3024.703125 0)"/>
+    <use xlink:href="#DejaVuSans-6e" transform="translate(3085.884766 0)"/>
+    <use xlink:href="#DejaVuSans-2e" transform="translate(3149.263672 0)"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcbfacf3caf">
+   <rect x="92.118821" y="67.275937" width="434.962359" height="362.88"/>
+  </clipPath>
+ </defs>
+</svg>

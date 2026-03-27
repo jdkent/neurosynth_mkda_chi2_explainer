@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>One Voxel, One Term, One Chi-Square Story</title>
+    <meta
+      name="description"
+      content="A static scrollytelling explainer of how a simplified Neurosynth association test works, from one 2x2 table to a whole-brain map."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=Spline+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="backdrop backdrop-one"></div>
+    <div class="backdrop backdrop-two"></div>
+    <header class="hero">
+      <div class="hero-copy reveal from-bottom">
+        <p class="eyebrow">Neurosynth, reduced to one worked example</p>
+        <h1>One voxel. One term. One chi-squared test.</h1>
+        <p class="hero-lead">
+          This page walks through a simplified version of the Neurosynth association test.
+          We will ask a single question: are papers that mention <strong>memory</strong>
+          more likely to report one specific voxel than papers that do not?
+        </p>
+        <div class="hero-note">
+          <span class="note-label">Important</span>
+          <p>
+            The counts below are intentionally illustrative so the logic is easy to follow.
+            Neurosynth applies the same contingency-table logic across many studies and many voxels.
+          </p>
+        </div>
+      </div>
+      <div class="hero-metrics reveal from-right">
+        <div class="hero-metric-card">
+          <span>Term</span>
+          <strong>memory</strong>
+        </div>
+        <div class="hero-metric-card">
+          <span>Voxel</span>
+          <strong>reported or not</strong>
+        </div>
+        <div class="hero-metric-card accent">
+          <span>Question</span>
+          <strong>Is the association stronger than chance?</strong>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="scene" id="scene-studies" data-scene="1">
+        <div class="scene-inner">
+          <div class="scene-copy">
+            <p class="step-label">Step 1</p>
+            <h2>Start with a stack of studies.</h2>
+            <p>
+              Neurosynth begins with thousands of papers. Each paper contributes two kinds of information:
+              words in the text and reported activation coordinates in the brain.
+            </p>
+            <p>
+              For this teaching example, imagine we only keep 120 papers. That is enough to see the structure
+              without drowning in scale.
+            </p>
+          </div>
+          <div class="scene-visual">
+            <figure class="visual-frame reveal from-right">
+              <img src="assets/figures/study-pool.svg?v=20260326c" alt="Study cards with varying text-feature dots and voxel-report indicators, with first-feature papers highlighted." />
+              <figcaption>
+                Each study contributes text features and reported voxel locations.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene" id="scene-term" data-scene="2">
+        <div class="scene-inner">
+          <div class="scene-copy">
+            <p class="step-label">Step 2</p>
+            <h2>Split the studies by one term.</h2>
+            <p>
+              We choose one feature: whether the paper meaningfully includes the word <strong>memory</strong>.
+              That produces two groups.
+            </p>
+            <ul class="plain-list">
+              <li>60 papers in the memory group</li>
+              <li>60 papers in the non-memory group</li>
+            </ul>
+            <p>
+              At this stage we still have not asked anything about the selected voxel.
+            </p>
+          </div>
+          <div class="scene-visual">
+            <figure class="visual-frame reveal from-left">
+              <img src="assets/figures/term-split.svg?v=20260326d" alt="Papers split into memory and non-memory groups, with text-feature dots indicating the cue term." />
+              <figcaption>
+                The term creates the two row groups used in the contingency table.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene" id="scene-voxel" data-scene="3">
+        <div class="scene-inner">
+          <div class="scene-copy">
+            <p class="step-label">Step 3</p>
+            <h2>Now reduce the brain to one voxel.</h2>
+            <p>
+              Pick one location in the brain and ask a binary question for every paper:
+              was that voxel reported or not?
+            </p>
+            <p>
+              In the real Neurosynth pipeline, each voxel is tested in turn. Here we freeze the story on one voxel so the table is easy to see.
+            </p>
+          </div>
+          <div class="scene-visual">
+            <figure class="visual-frame reveal from-right">
+              <img src="assets/figures/voxel-focus.svg?v=20260326b" alt="Nilearn glass brain with an overlaid voxel grid and one highlighted voxel cell." />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene scene-table" id="scene-table" data-scene="4">
+        <div class="scene-inner wide">
+          <div class="scene-copy">
+            <p class="step-label">Step 4</p>
+            <h2>Fill the 2x2 table.</h2>
+            <p>
+              Each paper lands in exactly one cell. The columns track whether the voxel was reported. The rows track whether the paper used the term memory.
+            </p>
+            <p>
+              As the cells appear, watch how the counts turn a vague question into something testable.
+            </p>
+          </div>
+          <div class="scene-visual full-width">
+            <div class="table-visual-frame reveal from-bottom" data-animate-group="table">
+              <div class="table-layout">
+                <div class="table-grid" role="img" aria-label="Two by two contingency table with whether memory is mentioned on rows and voxel reporting on columns.">
+                  <div class="axis-label axis-label-top">Voxel reported?</div>
+                  <div class="axis-label axis-label-left">Memory mentioned?</div>
+                  <div class="column-head column-head-yes">Yes</div>
+                  <div class="column-head column-head-no">No</div>
+                  <div class="row-head row-head-yes memory-head">Yes</div>
+                  <div class="row-head row-head-no">No</div>
+
+                  <article class="table-cell table-cell-a accent-cell" data-sequence="1">
+                    <span class="cell-value">45</span>
+                    <span class="cell-label">memory + voxel</span>
+                  </article>
+                  <article class="table-cell table-cell-b" data-sequence="2">
+                    <span class="cell-value">15</span>
+                    <span class="cell-label">memory + no voxel</span>
+                  </article>
+                  <article class="table-cell table-cell-c" data-sequence="3">
+                    <span class="cell-value">20</span>
+                    <span class="cell-label">not memory + voxel</span>
+                  </article>
+                  <article class="table-cell table-cell-d" data-sequence="4">
+                    <span class="cell-value">40</span>
+                    <span class="cell-label">not memory + no voxel</span>
+                  </article>
+                </div>
+                <div class="totals-column">
+                  <div class="total-card" data-sequence="5">
+                    <span>Total memory papers</span>
+                    <strong>60</strong>
+                  </div>
+                  <div class="total-card" data-sequence="6">
+                    <span>Total non-memory papers</span>
+                    <strong>60</strong>
+                  </div>
+                  <div class="total-card reported-total-card" data-sequence="7">
+                    <span>Total voxel-positive papers</span>
+                    <strong>65</strong>
+                  </div>
+                  <div class="total-card" data-sequence="8">
+                    <span>Total papers</span>
+                    <strong>120</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene scene-math" id="scene-ratios" data-scene="5">
+        <div class="scene-inner wide">
+          <div class="scene-copy">
+            <p class="step-label">Step 5</p>
+            <h2>Turn counts into ratios and expected counts.</h2>
+            <p>
+              The table matters because it lets us compare observed counts with what we would expect if term use and voxel reporting were unrelated.
+            </p>
+            <p>
+              Start by adding across rows and down columns. Those margins stay fixed. Under independence, the voxel should appear at the same overall rate in memory and non-memory papers, so the expected counts come directly from those margins.
+            </p>
+          </div>
+          <div class="scene-visual full-width">
+            <div class="math-panels reveal from-bottom" data-animate-group="math">
+              <article class="math-card metric-chip" data-sequence="1">
+                <span class="math-label">Memory row total</span>
+                <strong>45 + 15 = 60</strong>
+                <p>Add the two cells in the memory row.</p>
+              </article>
+              <article class="math-card metric-chip" data-sequence="2">
+                <span class="math-label">Not-memory row total</span>
+                <strong>20 + 40 = 60</strong>
+                <p>Add the two cells in the not-memory row.</p>
+              </article>
+              <article class="math-card metric-chip" data-sequence="3">
+                <span class="math-label">Voxel yes column total</span>
+                <strong>45 + 20 = 65</strong>
+                <p>Add the two cells in the voxel-yes column.</p>
+              </article>
+              <article class="math-card metric-chip" data-sequence="4">
+                <span class="math-label">Voxel no column total</span>
+                <strong>15 + 40 = 55</strong>
+                <p>Add the two cells in the voxel-no column.</p>
+              </article>
+              <article class="math-card formula-card" data-sequence="5">
+                <span class="math-label">Grand total</span>
+                <strong>45 + 15 + 20 + 40 = 120</strong>
+                <p>Add all four cells in the table.</p>
+              </article>
+              <article class="math-card metric-chip" data-sequence="6">
+                <span class="math-label">Observed ratio</span>
+                <strong>45 / 60 = 0.75</strong>
+                <p>In the observed data, 75% of memory papers report the voxel: P(voxel | memory).</p>
+              </article>
+              <article class="math-card metric-chip" data-sequence="7">
+                <span class="math-label">Comparison ratio</span>
+                <strong>20 / 60 = 0.33</strong>
+                <p>Only 33% of non-memory papers report it: P(voxel | not memory).</p>
+              </article>
+              <article class="math-card metric-chip" data-sequence="8">
+                <span class="math-label">What independence means</span>
+                <strong>Same voxel rate in both rows</strong>
+                <p>If the variables were independent, knowing a paper mentions memory would not change the chance of seeing the voxel.</p>
+              </article>
+              <article class="math-card formula-card" data-sequence="9">
+                <span class="math-label">Expected if independent</span>
+                <strong>(60 × 65) / 120 = 32.5</strong>
+                <p>Keep the memory row total fixed at 60 and the voxel-yes total fixed at 65. Under independence, their overlap should be 32.5 rather than the observed 45.</p>
+              </article>
+              <article class="math-card formula-card" data-sequence="10">
+                <span class="math-label">Expected if independent</span>
+                <strong>(60 × 55) / 120 = 27.5</strong>
+                <p>The same logic gives 27.5 for the memory + no-voxel cell. The other row gets the matching 32.5 and 27.5 counts because its row total is also 60.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene scene-stat" id="scene-stat" data-scene="6">
+        <div class="scene-inner wide">
+          <div class="scene-copy">
+            <p class="step-label">Step 6</p>
+            <h2>Compute the chi-squared statistic.</h2>
+            <p>
+              Now compare each observed count to its expected count under independence. Large deviations mean the observed table does not look like the "no relationship" baseline.
+            </p>
+            <p>
+              In this simplified example, the memory papers report the voxel much more often than the independence baseline would predict.
+            </p>
+          </div>
+          <div class="scene-visual full-width">
+            <div class="stat-layout reveal from-bottom" data-animate-group="stat">
+              <article class="equation-card" data-sequence="1">
+                <span class="math-label">Cell-by-cell contribution</span>
+                <p>
+                  (45 - 32.5)<sup>2</sup> / 32.5 +
+                  (20 - 32.5)<sup>2</sup> / 32.5 +
+                  (15 - 27.5)<sup>2</sup> / 27.5 +
+                  (40 - 27.5)<sup>2</sup> / 27.5
+                </p>
+                <p>Each term asks how far one observed cell is from its independence-based expected count, scaled by the expected count itself.</p>
+              </article>
+              <article class="equation-card result-card" data-sequence="2">
+                <span class="math-label">Result</span>
+                <strong>&chi;<sup>2</sup> = 20.98</strong>
+                <p>With 1 degree of freedom, the p-value is very small, so the association is unlikely under independence.</p>
+              </article>
+              <article class="equation-card result-card" data-sequence="3">
+                <span class="math-label">How Neurosynth uses it</span>
+                <p>
+                  Neurosynth turns the p-value into a signed statistical map value. Positive values mean the voxel is reported more often in memory papers than in non-memory papers.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene" id="scene-brain" data-scene="7">
+        <div class="scene-inner">
+          <div class="scene-copy">
+            <p class="step-label">Step 7</p>
+            <h2>Repeat that logic for every voxel in the brain.</h2>
+            <p>
+              The single-voxel table was just the unit test. Neurosynth repeats the same association test across the full brain mask, producing one statistical value per voxel.
+            </p>
+            <p>
+              After that, the map is thresholded so only the more reliable associations remain visible.
+            </p>
+          </div>
+          <div class="scene-visual">
+            <figure class="visual-frame reveal from-left">
+              <img src="assets/figures/whole-brain-map.svg?v=20260326c" alt="Nilearn glass brain with a thresholded whole-brain association map and one highlighted voxel cell." />
+              <figcaption>
+                The same 2x2 logic becomes a voxel-wise statistical map across the brain on the same glass-brain frame.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene scene-summary" id="scene-summary" data-scene="8">
+        <div class="scene-inner">
+          <div class="scene-copy reveal from-bottom">
+            <p class="step-label">Summary</p>
+            <h2>The story in one sentence</h2>
+            <p>
+              Neurosynth asks whether a voxel appears disproportionately often in papers that use a term, and the answer comes from a 2x2 table repeated across the brain.
+            </p>
+          </div>
+          <div class="scene-visual">
+            <div class="summary-stack reveal from-right">
+              <div class="summary-card">
+                <span>Observed</span>
+                <strong>45 vs 20</strong>
+              </div>
+              <div class="summary-card">
+                <span>Expected under independence</span>
+                <strong>32.5 vs 32.5</strong>
+              </div>
+              <div class="summary-card accent">
+                <span>Interpretation</span>
+                <strong>This voxel is more associated with memory-tagged papers.</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
